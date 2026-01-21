@@ -1,0 +1,63 @@
+#con{
+    display: flex;
+    flex-direction: row;
+}
+#one, #two, #three, #four{
+    width: 25%;
+    border: 1px black solid;
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+    background-color: rgba(128, 128, 128, 0.205);
+    border-radius: 10px;
+    box-shadow: grey 6px 7px 3px;
+}
+#FCB{
+    list-style-type: circle;
+    list-style-position: inside;
+}
+#name{
+    list-style-position: inside;
+    list-style-type:lower-greek;
+
+}
+#music{
+    list-style:square  inside ;
+
+}
+#PKO{
+    list-style-position: inside;
+}
+#WI{
+    list-style-image: url(Wisla_Płock.png);
+}
+#ZA{
+    list-style-image: url(Gornik_Zabrze.png);
+}
+#BI{
+    list-style-image: url(jag.png);
+}
+#CZ{
+    list-style-image: url(Rks_rakow_crest_ai.svg.png);
+}
+#PKO li{
+    margin-bottom: 6px;
+}
+#one{
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+#two{
+    margin-top: 60px;
+}
+#three{
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+#four{
+    margin-top: 60px;
+}
+li:hover{
+    transform: scale(1.5,1.5);
+}
+
